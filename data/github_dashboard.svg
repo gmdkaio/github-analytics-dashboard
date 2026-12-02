@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-01T13:21:46.305619</dc:date>
+    <dc:date>2026-12-02T19:26:56.494611</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -36,27 +36,27 @@ L 1156 187.4
 L 44 187.4 
 L 44 105.4 
 z
-" clip-path="url(#p2d6c5630a8)" style="fill: none; stroke: #262626; stroke-linejoin: miter"/>
+" clip-path="url(#p83bdbf413c)" style="fill: none; stroke: #262626; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 266.4 105.4 
 L 266.4 187.4 
-" clip-path="url(#p2d6c5630a8)" style="fill: none; stroke: #262626; stroke-linecap: square"/>
+" clip-path="url(#p83bdbf413c)" style="fill: none; stroke: #262626; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 488.8 105.4 
 L 488.8 187.4 
-" clip-path="url(#p2d6c5630a8)" style="fill: none; stroke: #262626; stroke-linecap: square"/>
+" clip-path="url(#p83bdbf413c)" style="fill: none; stroke: #262626; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
     <path d="M 711.2 105.4 
 L 711.2 187.4 
-" clip-path="url(#p2d6c5630a8)" style="fill: none; stroke: #262626; stroke-linecap: square"/>
+" clip-path="url(#p83bdbf413c)" style="fill: none; stroke: #262626; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
     <path d="M 933.6 105.4 
 L 933.6 187.4 
-" clip-path="url(#p2d6c5630a8)" style="fill: none; stroke: #262626; stroke-linecap: square"/>
+" clip-path="url(#p83bdbf413c)" style="fill: none; stroke: #262626; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 195.2 646 
@@ -64,7 +64,7 @@ L 204.2 646
 L 204.2 663 
 L 195.2 663 
 z
-" clip-path="url(#p2d6c5630a8)" style="fill: #ffffff"/>
+" clip-path="url(#p83bdbf413c)" style="fill: #ffffff"/>
    </g>
    <g id="text_1">
     <!-- gmdkaio@github -->
@@ -851,7 +851,7 @@ z
     </g>
    </g>
    <g id="text_4">
-    <!-- snapshot 2026-12-01 · 46 repos scanned · 0 archived -->
+    <!-- snapshot 2026-12-02 · 46 repos scanned · 0 archived -->
     <g style="fill: #8c8c8c" transform="translate(44 77.7) scale(0.14 -0.14)">
      <defs>
       <path id="JetBrainsMono-Regular-2e3" d="M 550 0 
@@ -1015,7 +1015,7 @@ z
      <use xlink:href="#JetBrainsMono-Regular-2e3" transform="translate(900 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-3a6" transform="translate(960 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-2e1" transform="translate(1020 0)"/>
-     <use xlink:href="#JetBrainsMono-Regular-2e2" transform="translate(1080 0)"/>
+     <use xlink:href="#JetBrainsMono-Regular-2e3" transform="translate(1080 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-335" transform="translate(1140 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-395" transform="translate(1200 0)"/>
      <use xlink:href="#JetBrainsMono-Regular-335" transform="translate(1260 0)"/>
@@ -1359,50 +1359,9 @@ z
     </g>
    </g>
    <g id="text_13">
-    <!-- 0 -->
+    <!-- 4 -->
     <g style="fill: #969696" transform="translate(951.6 146.4) scale(0.3 -0.3)">
-     <defs>
-      <path id="JetBrainsMono-ExtraBold-2e1" d="M 1920 -64 
-Q 1453 -64 1107 112 
-Q 762 288 573 605 
-Q 384 922 384 1344 
-L 384 3328 
-Q 384 3750 573 4067 
-Q 762 4384 1107 4560 
-Q 1453 4736 1920 4736 
-Q 2394 4736 2736 4560 
-Q 3078 4384 3267 4067 
-Q 3456 3750 3456 3328 
-L 3456 1344 
-Q 3456 922 3267 605 
-Q 3078 288 2736 112 
-Q 2394 -64 1920 -64 
-z
-M 1920 768 
-Q 2221 768 2390 921 
-Q 2560 1075 2560 1344 
-L 2560 3328 
-Q 2560 3597 2390 3750 
-Q 2221 3904 1920 3904 
-Q 1619 3904 1449 3750 
-Q 1280 3597 1280 3328 
-L 1280 1344 
-Q 1280 1075 1453 921 
-Q 1626 768 1920 768 
-z
-M 1920 1926 
-Q 1722 1926 1597 2038 
-Q 1472 2150 1472 2355 
-Q 1472 2560 1597 2665 
-Q 1722 2771 1920 2771 
-Q 2125 2771 2246 2665 
-Q 2368 2560 2368 2355 
-Q 2368 2150 2246 2038 
-Q 2125 1926 1920 1926 
-z
-" transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#JetBrainsMono-ExtraBold-2e1"/>
+     <use xlink:href="#JetBrainsMono-ExtraBold-2e5"/>
     </g>
    </g>
    <g id="text_14">
@@ -4108,9 +4067,9 @@ z
     </g>
    </g>
    <g id="text_78">
-    <!-- · -->
-    <g style="fill: #8c8c8c" transform="translate(1110.316279 417.6) scale(0.26 -0.26)">
-     <use xlink:href="#JetBrainsMono-Regular-395"/>
+    <!-- ▓ -->
+    <g style="fill: #ffffff" transform="translate(1110.316279 417.6) scale(0.26 -0.26)">
+     <use xlink:href="#JetBrainsMono-Regular-5c4"/>
     </g>
    </g>
    <g id="text_79">
@@ -5222,7 +5181,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p2d6c5630a8">
+  <clipPath id="p83bdbf413c">
    <rect x="0" y="0" width="1200" height="700"/>
   </clipPath>
  </defs>
